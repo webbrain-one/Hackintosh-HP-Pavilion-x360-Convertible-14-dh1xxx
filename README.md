@@ -1,3 +1,5 @@
+
+
 # [SUCCESS] HP Pavilion x360 Convertible 14-dh1xxx
 Tested before release.
 
@@ -29,7 +31,7 @@ Tested before release.
 
 ## Tutorial? at this point do u still need a tutorial? jk!
 Just download this repo and copy paste the EFI folder to your EFI partition. 
-Dont forget to add a compatible SMBIOS inside the config.plist before booting, [you can follow this guide](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/coffee-lake-plus.html#platforminfo).
+Don't forget to add a compatible SMBIOS inside the config.plist before booting, [you can follow this guide](https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/coffee-lake-plus.html#platforminfo).
 
 ## Some hacky tricks (not really lol)
 ### 1. Issues with Touchpad and Touchscreen
